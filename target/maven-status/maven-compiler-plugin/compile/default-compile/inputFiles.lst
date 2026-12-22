@@ -1,0 +1,9 @@
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/DataItem/DataItem.java
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/DataItem/DataItemBuilder.java
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/DataItem/Operators/AbstractTerm.java
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/DataItem/Operators/Equals.java
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/EventDispatcher/EventDispatcher.java
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/EventDispatcher/Observer.java
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/EventDispatcher/RuleContainingObserver.java
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/Self_EvaluatingRule/AbstractRuleContainer.java
+/home/8TB/coding/ObjectThinkingUtils/src/main/java/com/jwsamuels/Self_EvaluatingRule/Rule.java
