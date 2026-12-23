@@ -10,11 +10,18 @@ public class ReferenceDataItem implements DataItem {
 	private Method methodToBeCalled;
 	private Object value;
 	
-	public ReferenceDataItem(String itemLabel, Object item, String methodName) throws NoSuchMethodException, SecurityException {
-		label = itemLabel;
+	public ReferenceDataItem(String itemLabel, Object item, String methodName) throws IllegalArgumentException, NoSuchMethodException, SecurityException {
+		if (item == null) {
+			throw new IllegalArgumentException("A ReferenceDataItems object reference cannot be null.");
+		}
 		referenceObject = item;
+		label = itemLabel;
 		Class<?> classRef = referenceObject.getClass();
+		try {
 		methodToBeCalled = classRef.getDeclaredMethod(methodName);
+		}catch(NoSuchMethodException | NullPointerException e){
+			throw new NoSuchMethodException("Invalid Method Name for ReferenceDataItem.");
+		}
 		className = methodToBeCalled.getReturnType().toString();
 	}
 	@Override

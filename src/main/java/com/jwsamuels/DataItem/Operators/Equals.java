@@ -12,16 +12,11 @@ public class Equals implements AbstractTerm {
 		operand2 = operand2Reference;
 	}
 	
-	@Override
-	public void Instantiate() {
-		operand1.Instantiate();
-		operand2.Instantiate();
-	}
-	
 	//This is the Equals Operator, so the return object will be a boolean after comparing the values of the two DataItems.
 	@Override
 	public Object Resolve() {
-		result = (operand1.GetValue() == operand2.GetValue());
+		
+		result = (operand1.provideValue() == operand2.provideValue());
 		return result;
 	}
 
